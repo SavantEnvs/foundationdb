@@ -1,0 +1,9 @@
+project: savantenvs/foundationdb
+target: fuzz-tls-verify-peers
+cmds:
+  - cmd: /mayhem/fuzz_tls_verify_peers
+    libfuzzer: true
+    timeout: 5
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-tls-verify-peers/testsuite
